@@ -1,0 +1,272 @@
+{
+  "harness": "compact",
+  "by_horizon": {
+    "1": {
+      "episodes": 30,
+      "success": 1.0,
+      "mean_turns": 5.83,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 1.0,
+      "final_prompt_tokens_mean": 251,
+      "failure_labels": {},
+      "minutes": 1.9
+    },
+    "2": {
+      "episodes": 30,
+      "success": 1.0,
+      "mean_turns": 9.43,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 1.0,
+      "final_prompt_tokens_mean": 286.9,
+      "failure_labels": {},
+      "minutes": 3.5
+    },
+    "3": {
+      "episodes": 30,
+      "success": 1.0,
+      "mean_turns": 13.37,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 1.0,
+      "final_prompt_tokens_mean": 326.3,
+      "failure_labels": {},
+      "minutes": 5.6
+    },
+    "4": {
+      "episodes": 30,
+      "success": 0.933,
+      "mean_turns": 16.7,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 0.986,
+      "final_prompt_tokens_mean": 352.7,
+      "failure_labels": {
+        "wrong_row": 2,
+        "wrong_status": 2
+      },
+      "minutes": 7.5
+    }
+  },
+  "success_all": 0.983,
+  "examples": [
+    {
+      "seed": 901000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Synopsys",
+        "set 4 status interview",
+        "set 4 deadline Dec 30",
+        "done"
+      ]
+    },
+    {
+      "seed": 901010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Synopsys",
+        "set 5 status interview",
+        "set 5 deadline Jan 8",
+        "open 2",
+        "done"
+      ]
+    },
+    {
+      "seed": 901020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Wealthsimple",
+        "set 6 status interview",
+        "set 6 deadline Dec 13",
+        "done"
+      ]
+    },
+    {
+      "seed": 902000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Ciena",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Intel",
+        "set 1 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 902010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Marvell",
+        "set 6 status rejected",
+        "open 2",
+        "open 3",
+        "find Micron",
+        "set 3 status interview",
+        "set 3 deadline Jan 11",
+        "done"
+      ]
+    },
+    {
+      "seed": 902020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Cisco",
+        "set 2 status rejected",
+        "open 3",
+        "find Sierra Wireless",
+        "set 5 status interview",
+        "set 5 deadline Dec 16",
+        "done"
+      ]
+    },
+    {
+      "seed": 903000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Sierra Wireless",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Rivian",
+        "set 2 status oa",
+        "set 2 deadline Jan 7",
+        "open 3",
+        "find Broadcom",
+        "set 4 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Cadence",
+        "set 5 status rejected",
+        "open 2",
+        "find Shopify",
+        "set 4 status oa",
+        "set 4 deadline Dec 9",
+        "open 3",
+        "find Bosch",
+        "set 10 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Arista",
+        "set 5 status oa",
+        "set 5 deadline Dec 22",
+        "open 2",
+        "find Kinaxis",
+        "set 7 status rejected",
+        "open 3",
+        "open 4",
+        "find Nvidia",
+        "set 10 status oa",
+        "set 10 deadline Dec 13",
+        "done"
+      ]
+    },
+    {
+      "seed": 904000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Tenstorrent",
+        "add Tenstorrent | Embedded Software Intern | applied",
+        "open 2",
+        "find Qualcomm",
+        "set 3 status rejected",
+        "open 3",
+        "find Shopify",
+        "set 10 status oa",
+        "set 10 deadline Jan 14",
+        "open 4",
+        "find Cisco",
+        "set 6 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 904010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Lockheed Martin",
+        "set 2 status interview",
+        "set 2 deadline Dec 13",
+        "open 2",
+        "find Rivian",
+        "set 6 status oa",
+        "set 6 deadline Dec 13",
+        "open 3",
+        "find Ecobee",
+        "set 11 status rejected",
+        "open 4",
+        "find Kinaxis",
+        "set 3 status oa",
+        "set 3 deadline Jan 8",
+        "done"
+      ]
+    },
+    {
+      "seed": 904020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find SAP",
+        "set 2 status rejected",
+        "open 3",
+        "find Samsung",
+        "add Samsung | Embedded Software Intern | applied",
+        "open 4",
+        "find Cadence",
+        "add Cadence | Firmware Intern | applied",
+        "open 5",
+        "find Synopsys",
+        "set 1 status interview",
+        "set 1 deadline Jan 3",
+        "done"
+      ]
+    }
+  ],
+  "adapter": "runs/sft_compact_left"
+}

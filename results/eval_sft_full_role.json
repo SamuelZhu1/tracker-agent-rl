@@ -1,0 +1,289 @@
+{
+  "harness": "full",
+  "by_horizon": {
+    "1": {
+      "episodes": 30,
+      "success": 1.0,
+      "mean_turns": 5.83,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 1.0,
+      "final_prompt_tokens_mean": 291.5,
+      "failure_labels": {},
+      "minutes": 2.0
+    },
+    "2": {
+      "episodes": 30,
+      "success": 0.8,
+      "mean_turns": 9.27,
+      "invalid_action_rate": 0.0108,
+      "deadline_recall": 0.844,
+      "final_prompt_tokens_mean": 424.9,
+      "failure_labels": {
+        "wrong_status": 4,
+        "missed_deadline": 2,
+        "bad_format": 2
+      },
+      "minutes": 4.1
+    },
+    "3": {
+      "episodes": 30,
+      "success": 0.767,
+      "mean_turns": 12.93,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 0.906,
+      "final_prompt_tokens_mean": 569.2,
+      "failure_labels": {
+        "missed_email": 3,
+        "wrong_status": 3,
+        "missing_row": 2,
+        "missed_deadline": 2,
+        "wrong_row": 1
+      },
+      "minutes": 7.3
+    },
+    "4": {
+      "episodes": 30,
+      "success": 0.733,
+      "mean_turns": 16.1,
+      "invalid_action_rate": 0.0021,
+      "deadline_recall": 0.917,
+      "final_prompt_tokens_mean": 690.4,
+      "failure_labels": {
+        "wrong_status": 6,
+        "missed_deadline": 2,
+        "missed_email": 2,
+        "bad_format": 1,
+        "missing_row": 1,
+        "wrong_row": 1
+      },
+      "minutes": 10.7
+    }
+  },
+  "success_all": 0.825,
+  "examples": [
+    {
+      "seed": 901000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Synopsys | Validation Intern",
+        "set 4 status interview",
+        "set 4 deadline Dec 30",
+        "done"
+      ]
+    },
+    {
+      "seed": 901010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Synopsys | Backend Intern",
+        "set 5 status interview",
+        "set 5 deadline Jan 8",
+        "open 2",
+        "done"
+      ]
+    },
+    {
+      "seed": 901020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Wealthsimple | Embedded Software Intern",
+        "set 6 status interview",
+        "set 6 deadline Dec 13",
+        "done"
+      ]
+    },
+    {
+      "seed": 902000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Ciena | Driver Development Intern",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Intel | ML Research Intern",
+        "set 1 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 902010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Marvell | Systems Software Intern",
+        "set 6 status rejected",
+        "open 2",
+        "open 3",
+        "find Micron | Data Engineering Intern",
+        "set 3 status interview",
+        "set 3 deadline Jan 11",
+        "done"
+      ]
+    },
+    {
+      "seed": 902020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Cisco | Systems Software Intern",
+        "set 2 status rejected",
+        "open 3",
+        "find Sierra Wireless | Software Engineer Intern",
+        "set 5 status interview",
+        "set 5 deadline Dec 16",
+        "done"
+      ]
+    },
+    {
+      "seed": 903000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Sierra Wireless | Data Engineering Intern",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Rivian | GPU Compiler Intern",
+        "set 2 status oa",
+        "set 2 deadline Jan 7",
+        "open 3",
+        "find Broadcom | Systems Software Intern",
+        "set 4 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903010,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Cadence | Backend Intern",
+        "set 5 status rejected",
+        "open 2",
+        "find Shopify | ML Research Intern",
+        "set 4 status oa",
+        "set 4 deadline Dec 9",
+        "open 3",
+        "find Bosch | Embedded Software Intern",
+        "set 10 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903020,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Arista | Firmware Intern",
+        "set 5 status oa",
+        "set 5 deadline Dec 22",
+        "open 2",
+        "find Kinaxis | Software Engineer Intern",
+        "set 7 status rejected",
+        "open 3",
+        "done"
+      ]
+    },
+    {
+      "seed": 904000,
+      "success": false,
+      "labels": [
+        "bad_format",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Tenstorrent",
+        "add Tenstorrent | Embedded Software Intern | applied",
+        "open 2",
+        "find Qualcomm | Software Engineer Intern",
+        "set 3 status rejected",
+        "open 3",
+        "find Shopify | Embedded Software Intern",
+        "set 10 status code | set 10 deadline Jan 14",
+        "open 4",
+        "find Cisco | ML Research Intern",
+        "set 6 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 904010,
+      "success": false,
+      "labels": [
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Lockheed Martin | Embedded Software Intern",
+        "set 2 status interview",
+        "set 2 deadline Dec 13",
+        "open 2",
+        "find Rivian | Firmware Intern",
+        "set 6 status oa",
+        "set 6 deadline Dec 13",
+        "open 3",
+        "find Ecobee | Driver Development Intern",
+        "set 11 status rejected",
+        "open 4",
+        "find Kinaxis | Embedded Software Intern",
+        "set 3 status interview",
+        "set 3 deadline Jan 8",
+        "done"
+      ]
+    },
+    {
+      "seed": 904020,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find SAP | Driver Development Intern",
+        "set 2 status rejected",
+        "open 3",
+        "find Samsung | Embedded Software Intern",
+        "add Samsung | Embedded Software Intern | applied",
+        "open 4",
+        "find Cadence | Firmware Intern",
+        "add Cadence | Firmware Intern | applied",
+        "open 5",
+        "find Synopsys | Embedded Software Intern",
+        "set 1 status interview",
+        "set 1 deadline Jan 3",
+        "done"
+      ]
+    }
+  ],
+  "adapter": "runs/sft_full_role"
+}

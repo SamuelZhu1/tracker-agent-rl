@@ -8,6 +8,8 @@ Two harnesses:
 """
 from __future__ import annotations
 
+import os
+
 from .env import ACTION_HELP, Episode
 
 SYSTEM = (
@@ -17,6 +19,9 @@ SYSTEM = (
 )
 INSTRUCTION = "Update my tracker for the new emails in my inbox."
 RECENT = 3
+# "left": the memory card also lists the emails not opened yet, so the model does not have to
+# work out from the inbox and the opened list what is still to do. Set by TRACKER_CARD.
+CARD = os.environ.get("TRACKER_CARD", "v1")
 
 
 def full_messages(ep: Episode) -> list[dict]:
@@ -38,6 +43,9 @@ def memory_card(ep: Episode) -> str:
     lines = [INSTRUCTION]
     lines.append("Inbox: " + (inbox.replace("\n", " ; ") if inbox else "(not listed yet)"))
     lines.append("Opened emails: " + (", ".join(map(str, ep.opened)) or "none"))
+    if CARD == "left" and inbox:
+        left = [str(e.eid) for e in ep.task.emails if e.eid not in ep.opened]
+        lines.append("Not opened yet: " + (", ".join(left) or "none"))
     lines.append("Current email: " + (current or "none"))
     lines.append("Edits so far: " + ("; ".join(edits) if edits else "none"))
     recent = ep.turns[-RECENT:]

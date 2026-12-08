@@ -1,0 +1,13 @@
+{"step": 1, "reward_mean": 0.312, "success": 0.312, "flat_groups": 2, "groups": 4, "turns": 175, "loss": -0.0495, "rollout_sec": 177.6, "step_sec": 191.8}
+{"step": 2, "reward_mean": 0.812, "success": 0.812, "flat_groups": 2, "groups": 4, "turns": 220, "loss": -0.0932, "rollout_sec": 108.3, "step_sec": 123.9}
+{"step": 3, "reward_mean": 0.438, "success": 0.438, "flat_groups": 1, "groups": 4, "turns": 197, "loss": -0.0348, "rollout_sec": 108.4, "step_sec": 127.6}
+{"step": 4, "reward_mean": 0.625, "success": 0.625, "flat_groups": 1, "groups": 4, "turns": 200, "loss": -0.0577, "rollout_sec": 155.3, "step_sec": 180.3}
+{"step": 5, "reward_mean": 0.562, "success": 0.562, "flat_groups": 3, "groups": 4, "turns": 211, "loss": -0.0103, "rollout_sec": 120.1, "step_sec": 124.9}
+{"step": 6, "reward_mean": 0.688, "success": 0.688, "flat_groups": 3, "groups": 4, "turns": 251, "loss": -0.0356, "rollout_sec": 159.8, "step_sec": 169.7}
+{"step": 7, "reward_mean": 0.75, "success": 0.75, "flat_groups": 4, "groups": 4, "turns": 169, "loss": 0.0, "rollout_sec": 83.7, "step_sec": 83.7}
+{"step": 8, "reward_mean": 0.5, "success": 0.5, "flat_groups": 4, "groups": 4, "turns": 224, "loss": 0.0, "rollout_sec": 137.1, "step_sec": 137.1}
+{"step": 9, "reward_mean": 0.5, "success": 0.5, "flat_groups": 4, "groups": 4, "turns": 203, "loss": 0.0, "rollout_sec": 126.3, "step_sec": 126.3}
+{"step": 10, "reward_mean": 0.5, "success": 0.5, "flat_groups": 4, "groups": 4, "turns": 175, "loss": 0.0, "rollout_sec": 90.7, "step_sec": 90.7}
+{"step": 11, "reward_mean": 0.312, "success": 0.312, "flat_groups": 2, "groups": 4, "turns": 227, "loss": -0.0642, "rollout_sec": 126.1, "step_sec": 140.7}
+{"step": 12, "reward_mean": 0.5, "success": 0.5, "flat_groups": 1, "groups": 4, "turns": 212, "loss": -0.0475, "rollout_sec": 130.4, "step_sec": 152.7}
+{"done": true, "minutes": 27.5, "peak_rss_gb": 6.48}

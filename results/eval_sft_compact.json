@@ -1,0 +1,293 @@
+{
+  "harness": "compact",
+  "by_horizon": {
+    "1": {
+      "episodes": 30,
+      "success": 0.6,
+      "mean_turns": 6.7,
+      "invalid_action_rate": 0.0945,
+      "deadline_recall": 0.917,
+      "final_prompt_tokens_mean": 246.1,
+      "failure_labels": {
+        "bad_format": 9,
+        "no_done": 7,
+        "wrong_status": 3,
+        "wrong_row": 2,
+        "touched_other": 2,
+        "missed_deadline": 1
+      },
+      "minutes": 2.7
+    },
+    "2": {
+      "episodes": 30,
+      "success": 0.233,
+      "mean_turns": 7.37,
+      "invalid_action_rate": 0.0271,
+      "deadline_recall": 0.531,
+      "final_prompt_tokens_mean": 270.3,
+      "failure_labels": {
+        "missed_email": 18,
+        "wrong_status": 18,
+        "wrong_row": 7,
+        "bad_format": 3,
+        "no_done": 3,
+        "missing_row": 3,
+        "touched_other": 1
+      },
+      "minutes": 3.1
+    },
+    "3": {
+      "episodes": 30,
+      "success": 0.067,
+      "mean_turns": 9.23,
+      "invalid_action_rate": 0.0036,
+      "deadline_recall": 0.528,
+      "final_prompt_tokens_mean": 299.0,
+      "failure_labels": {
+        "wrong_status": 25,
+        "missed_email": 22,
+        "wrong_row": 8,
+        "missing_row": 5,
+        "touched_other": 3,
+        "bad_format": 1
+      },
+      "minutes": 4.3
+    },
+    "4": {
+      "episodes": 30,
+      "success": 0.033,
+      "mean_turns": 8.1,
+      "invalid_action_rate": 0.0,
+      "deadline_recall": 0.292,
+      "final_prompt_tokens_mean": 305.5,
+      "failure_labels": {
+        "missed_email": 29,
+        "wrong_status": 27,
+        "missing_row": 9,
+        "wrong_row": 8,
+        "touched_other": 2
+      },
+      "minutes": 3.5
+    }
+  },
+  "success_all": 0.233,
+  "examples": [
+    {
+      "seed": 901000,
+      "success": false,
+      "labels": [
+        "bad_format",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Synopsys",
+        "set 4 status interview",
+        "set 4 deadline Dec 30",
+        "open 3",
+        "open 3",
+        "find Synopsys",
+        "set 4 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 901010,
+      "success": false,
+      "labels": [
+        "touched_other"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Synopsys",
+        "set 5 status interview",
+        "set 5 deadline Jan 8",
+        "open 2",
+        "find Steampowered",
+        "add Steampowered | game developer | rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 901020,
+      "success": false,
+      "labels": [
+        "bad_format",
+        "no_done"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Wealthsimple",
+        "set 6 status interview",
+        "set 6 deadline Dec 13",
+        "open 2",
+        "open 3",
+        "find Wealthsimple"
+      ]
+    },
+    {
+      "seed": 902000,
+      "success": true,
+      "labels": [],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Ciena",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Intel",
+        "set 1 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 902010,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Marvell",
+        "set 6 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 902020,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find Cisco",
+        "set 2 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903000,
+      "success": false,
+      "labels": [
+        "wrong_row",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Sierra Wireless",
+        "set 3 status interview",
+        "set 3 deadline Dec 26",
+        "open 2",
+        "find Rivian",
+        "set 2 status oa",
+        "set 2 deadline Jan 7",
+        "open 3",
+        "find Broadcom",
+        "set 8 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903010,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Cadence",
+        "set 5 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 903020,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Arista",
+        "set 5 status oa",
+        "set 5 deadline Dec 22",
+        "open 2",
+        "find Kinaxis",
+        "set 7 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 904000,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Tenstorrent",
+        "add Tenstorrent | Embedded Software Intern | applied",
+        "done"
+      ]
+    },
+    {
+      "seed": 904010,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "find Lockheed Martin",
+        "set 2 status interview",
+        "set 2 deadline Dec 13",
+        "open 2",
+        "find Rivian",
+        "set 6 status oa",
+        "set 6 deadline Dec 13",
+        "open 3",
+        "find Ecobee",
+        "set 11 status rejected",
+        "done"
+      ]
+    },
+    {
+      "seed": 904020,
+      "success": false,
+      "labels": [
+        "missed_email",
+        "missing_row",
+        "wrong_status"
+      ],
+      "actions": [
+        "inbox",
+        "open 1",
+        "open 2",
+        "find SAP",
+        "set 2 status rejected",
+        "done"
+      ]
+    }
+  ],
+  "adapter": "runs/sft_compact"
+}

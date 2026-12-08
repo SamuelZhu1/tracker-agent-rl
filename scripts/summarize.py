@@ -5,6 +5,7 @@ import os
 R = "results"
 rows = [("SFT, full history", "eval_sft_full.json"), ("SFT, compact memory (3 sampled turns per demo)", "eval_sft_compact.json"),
         ("SFT, compact memory (every turn)", "eval_sft_compact_all.json"),
+        ("SFT, compact memory + emails not opened yet (every turn)", "eval_sft_compact_left.json"),
         ("SFT, full history, find takes the role", "eval_sft_full_role.json"),
         ("SFT full + RL, sparse reward", "eval_rl_sparse.json"), ("SFT full + RL, partial-credit reward", "eval_rl_dense.json")]
 print("| Model | 1 email | 2 | 3 | 4 | All | Deadline recall (4 emails) | Prompt tokens at end (4 emails) |")
