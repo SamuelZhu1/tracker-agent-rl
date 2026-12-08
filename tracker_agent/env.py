@@ -7,6 +7,7 @@ The target sheet is computed by the generator, so every episode is checkable.
 from __future__ import annotations
 
 import copy
+import os
 import random
 import re
 from dataclasses import dataclass, field
@@ -168,8 +169,13 @@ def make_task(seed: int, n_emails: int, p_noise: float = 0.35) -> Task:
 
 # ---------------------------------------------------------------- the episode
 
+# Tool set. "v1": find takes a company only. "role": find also takes the role from the
+# email ("find <company> | <role>"), so a company with two applications returns one row.
+# Chosen by the TRACKER_TOOLS environment variable so every earlier run stays reproducible.
+TOOLS = os.environ.get("TRACKER_TOOLS", "v1")
+_FIND_HELP = "find <company> | <role>" if TOOLS == "role" else "find <company>"
 ACTION_HELP = (
-    "inbox | open <email id> | find <company> | set <row id> status <applied|oa|interview|rejected|offer> | "
+    "inbox | open <email id> | " + _FIND_HELP + " | set <row id> status <applied|oa|interview|rejected|offer> | "
     "set <row id> deadline <Mon D or -> | add <company> | <role> | <status> | done"
 )
 
@@ -222,8 +228,9 @@ class Episode:
             return f"email {eid} from {e.sender}: {e.body}"
         m = re.fullmatch(r"find (.+)", a)
         if m:
-            q = m.group(1).strip().lower()
-            return render_rows([r for r in self.sheet if q in r["company"].lower()])
+            q, _, role_q = (x.strip().lower() for x in m.group(1).partition("|"))
+            return render_rows([r for r in self.sheet if q in r["company"].lower()
+                                and (not role_q or role_q in r["role"].lower())])
         m = re.fullmatch(r"set (\d+) (status|deadline) (.+)", a)
         if m:
             rid, fld, val = int(m.group(1)), m.group(2), m.group(3).strip()

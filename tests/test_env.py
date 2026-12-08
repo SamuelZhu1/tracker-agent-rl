@@ -63,3 +63,28 @@ def test_compact_prompt_stays_short():
     full = sum(len(m["content"]) for m in messages(ep, "full"))
     compact = sum(len(m["content"]) for m in messages(ep, "compact"))
     assert compact < full
+
+
+def test_find_with_role_returns_one_row():
+    from tracker_agent.env import Episode, make_task
+    for seed in range(200):
+        task = make_task(seed, 4)
+        amb = [c for c in task.cases if getattr(c, "ambiguous", False)]
+        if amb:
+            break
+    c = amb[0]
+    ep = Episode.start(task)
+    both = ep.step(f"find {c.company}")
+    one = ep.step(f"find {c.company} | {c.role}")
+    assert both.count("row ") == 2 and one.count("row ") == 1 and c.role in one
+
+
+def test_expert_solves_tasks_with_role_tools(monkeypatch):
+    from tracker_agent import env, expert
+    monkeypatch.setattr(env, "TOOLS", "role")
+    for seed in range(50):
+        task = env.make_task(seed, 1 + seed % 4)
+        ep = env.Episode.start(task)
+        for a in expert.expert_actions(task):
+            ep.step(a)
+        assert env.success(ep)
