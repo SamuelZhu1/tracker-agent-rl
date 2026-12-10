@@ -1,4 +1,4 @@
-# tracker-agent-rl
+# Job Application Email Agent
 
 A half-billion-parameter model trained to keep my internship application tracker in sync with my inbox, over many tool calls, on a 4-core CPU with no GPU.
 
